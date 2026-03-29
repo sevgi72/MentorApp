@@ -1,50 +1,86 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\PC\\OneDrive\\Desktop\\Mentorapp\\",
+  "WorkspaceRootPath": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|c:\\users\\pc\\onedrive\\desktop\\mentorapp\\mentorapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|solutionrelative:mentorapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|c:\\users\\sevgimf\\desktop\\mentorapp\\mentorapp\\wwwroot\\assets\\js\\main.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|solutionrelative:mentorapp\\wwwroot\\assets\\js\\main.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|c:\\users\\pc\\onedrive\\desktop\\mentorapp\\mentorapp\\data\\mentorappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|solutionrelative:mentorapp\\data\\mentorappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|c:\\users\\sevgimf\\desktop\\mentorapp\\mentorapp\\viewmodels\\pricingvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|solutionrelative:mentorapp\\viewmodels\\pricingvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|c:\\users\\pc\\onedrive\\desktop\\mentorapp\\mentorapp\\models\\slider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|solutionrelative:mentorapp\\models\\slider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|c:\\users\\pc\\onedrive\\desktop\\mentorapp\\mentorapp\\data\\migrations\\20260329025914_mig_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|solutionrelative:mentorapp\\data\\migrations\\20260329025914_mig_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|c:\\users\\pc\\onedrive\\desktop\\mentorapp\\mentorapp\\data\\migrations\\mentorappdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|solutionrelative:mentorapp\\data\\migrations\\mentorappdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|c:\\users\\pc\\onedrive\\desktop\\mentorapp\\mentorapp\\views\\pricing\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|c:\\users\\sevgimf\\desktop\\mentorapp\\mentorapp\\views\\pricing\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|solutionrelative:mentorapp\\views\\pricing\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|c:\\users\\pc\\onedrive\\desktop\\mentorapp\\mentorapp\\controllers\\pricingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|c:\\users\\sevgimf\\desktop\\mentorapp\\mentorapp\\controllers\\pricingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|solutionrelative:mentorapp\\controllers\\pricingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|c:\\users\\pc\\onedrive\\desktop\\mentorapp\\mentorapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|solutionrelative:mentorapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|c:\\users\\sevgimf\\desktop\\mentorapp\\mentorapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|solutionrelative:mentorapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|c:\\users\\pc\\onedrive\\desktop\\mentorapp\\mentorapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|c:\\users\\sevgimf\\desktop\\mentorapp\\mentorapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|solutionrelative:mentorapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|c:\\users\\pc\\onedrive\\desktop\\mentorapp\\mentorapp\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|solutionrelative:mentorapp\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+      "AbsoluteMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|c:\\users\\sevgimf\\desktop\\mentorapp\\mentorapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|solutionrelative:mentorapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|c:\\users\\pc\\onedrive\\desktop\\mentorapp\\mentorapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|solutionrelative:mentorapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|c:\\users\\sevgimf\\desktop\\mentorapp\\mentorapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|solutionrelative:mentorapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|c:\\users\\sevgimf\\desktop\\mentorapp\\mentorapp\\models\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|solutionrelative:mentorapp\\models\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|c:\\users\\sevgimf\\desktop\\mentorapp\\mentorapp\\models\\pricingservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|solutionrelative:mentorapp\\models\\pricingservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|c:\\users\\sevgimf\\desktop\\mentorapp\\mentorapp\\models\\pricing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|solutionrelative:mentorapp\\models\\pricing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|c:\\users\\sevgimf\\desktop\\mentorapp\\mentorapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|solutionrelative:mentorapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|c:\\users\\sevgimf\\desktop\\mentorapp\\mentorapp\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|solutionrelative:mentorapp\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|c:\\users\\sevgimf\\desktop\\mentorapp\\mentorapp\\data\\mentorappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|solutionrelative:mentorapp\\data\\mentorappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|c:\\users\\sevgimf\\desktop\\mentorapp\\mentorapp\\data\\migrations\\mentorappdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|solutionrelative:mentorapp\\data\\migrations\\mentorappdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|c:\\users\\sevgimf\\desktop\\mentorapp\\mentorapp\\models\\slider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|solutionrelative:mentorapp\\models\\slider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|c:\\users\\sevgimf\\desktop\\mentorapp\\mentorapp\\data\\migrations\\20260329025914_mig_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|solutionrelative:mentorapp\\data\\migrations\\20260329025914_mig_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|c:\\users\\sevgimf\\desktop\\mentorapp\\mentorapp\\data\\migrations\\20260329035820_mig_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|solutionrelative:mentorapp\\data\\migrations\\20260329035820_mig_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|c:\\users\\sevgimf\\desktop\\mentorapp\\mentorapp\\mentorapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|solutionrelative:mentorapp\\mentorapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|c:\\users\\sevgimf\\desktop\\mentorapp\\mentorapp\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{6677D1EB-34EC-46CE-8D9A-CB8AA00D8C4C}|Mentorapp\\Mentorapp.csproj|solutionrelative:mentorapp\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     }
   ],
   "DocumentGroupContainers": [
@@ -54,150 +90,249 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "MentorappDbContextModelSnapshot.cs",
-              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\Mentorapp\\Mentorapp\\Data\\Migrations\\MentorappDbContextModelSnapshot.cs",
-              "RelativeDocumentMoniker": "Mentorapp\\Data\\Migrations\\MentorappDbContextModelSnapshot.cs",
-              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\Mentorapp\\Mentorapp\\Data\\Migrations\\MentorappDbContextModelSnapshot.cs",
-              "RelativeToolTip": "Mentorapp\\Data\\Migrations\\MentorappDbContextModelSnapshot.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-29T03:03:17.871Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "20260329025914_mig_1.cs",
-              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\Mentorapp\\Mentorapp\\Data\\Migrations\\20260329025914_mig_1.cs",
-              "RelativeDocumentMoniker": "Mentorapp\\Data\\Migrations\\20260329025914_mig_1.cs",
-              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\Mentorapp\\Mentorapp\\Data\\Migrations\\20260329025914_mig_1.cs",
-              "RelativeToolTip": "Mentorapp\\Data\\Migrations\\20260329025914_mig_1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-29T02:59:32.682Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Slider.cs",
-              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\Mentorapp\\Mentorapp\\Models\\Slider.cs",
-              "RelativeDocumentMoniker": "Mentorapp\\Models\\Slider.cs",
-              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\Mentorapp\\Mentorapp\\Models\\Slider.cs",
-              "RelativeToolTip": "Mentorapp\\Models\\Slider.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-29T02:54:24.452Z",
+              "DocumentIndex": 0,
+              "Title": "main.js",
+              "DocumentMoniker": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\wwwroot\\assets\\js\\main.js",
+              "RelativeDocumentMoniker": "Mentorapp\\wwwroot\\assets\\js\\main.js",
+              "ToolTip": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\wwwroot\\assets\\js\\main.js",
+              "RelativeToolTip": "Mentorapp\\wwwroot\\assets\\js\\main.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-03-29T09:26:00.805Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "MentorappDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\Mentorapp\\Mentorapp\\Data\\MentorappDbContext.cs",
-              "RelativeDocumentMoniker": "Mentorapp\\Data\\MentorappDbContext.cs",
-              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\Mentorapp\\Mentorapp\\Data\\MentorappDbContext.cs",
-              "RelativeToolTip": "Mentorapp\\Data\\MentorappDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Title": "PricingVm.cs",
+              "DocumentMoniker": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\ViewModels\\PricingVm.cs",
+              "RelativeDocumentMoniker": "Mentorapp\\ViewModels\\PricingVm.cs",
+              "ToolTip": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\ViewModels\\PricingVm.cs",
+              "RelativeToolTip": "Mentorapp\\ViewModels\\PricingVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-29T02:43:32.677Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\Mentorapp\\Mentorapp\\Program.cs",
-              "RelativeDocumentMoniker": "Mentorapp\\Program.cs",
-              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\Mentorapp\\Mentorapp\\Program.cs",
-              "RelativeToolTip": "Mentorapp\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-29T02:25:10.356Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\Mentorapp\\Mentorapp\\Views\\Pricing\\Index.cshtml",
-              "RelativeDocumentMoniker": "Mentorapp\\Views\\Pricing\\Index.cshtml",
-              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\Mentorapp\\Mentorapp\\Views\\Pricing\\Index.cshtml",
-              "RelativeToolTip": "Mentorapp\\Views\\Pricing\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGUAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-03-29T02:40:02.623Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "PricingController.cs",
-              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\Mentorapp\\Mentorapp\\Controllers\\PricingController.cs",
-              "RelativeDocumentMoniker": "Mentorapp\\Controllers\\PricingController.cs",
-              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\Mentorapp\\Mentorapp\\Controllers\\PricingController.cs",
-              "RelativeToolTip": "Mentorapp\\Controllers\\PricingController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-29T02:38:36.084Z",
+              "WhenOpened": "2026-03-29T06:28:57.767Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\Mentorapp\\Mentorapp\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "Mentorapp\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\Mentorapp\\Mentorapp\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "Mentorapp\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAABYAAAAAAAAAAAD4vy0AAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-03-29T02:28:03.721Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\Mentorapp\\Mentorapp\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "Mentorapp\\Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\Mentorapp\\Mentorapp\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "Mentorapp\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "Service.cs",
+              "DocumentMoniker": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\Models\\Service.cs",
+              "RelativeDocumentMoniker": "Mentorapp\\Models\\Service.cs",
+              "ToolTip": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\Models\\Service.cs",
+              "RelativeToolTip": "Mentorapp\\Models\\Service.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-29T02:32:23.776Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "_Layout.cshtml.css",
-              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\Mentorapp\\Mentorapp\\Views\\Shared\\_Layout.cshtml.css",
-              "RelativeDocumentMoniker": "Mentorapp\\Views\\Shared\\_Layout.cshtml.css",
-              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\Mentorapp\\Mentorapp\\Views\\Shared\\_Layout.cshtml.css",
-              "RelativeToolTip": "Mentorapp\\Views\\Shared\\_Layout.cshtml.css",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-03-29T02:27:45.087Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-29T06:24:54.249Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
               "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\Mentorapp\\Mentorapp\\Views\\Home\\Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "Mentorapp\\Views\\Home\\Index.cshtml",
-              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\Mentorapp\\Mentorapp\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\Views\\Home\\Index.cshtml",
               "RelativeToolTip": "Mentorapp\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAF8BAAAAAAAAAAAIwGsBAAAmAAAAAAAAAA==",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAE8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-03-29T02:23:18.826Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-29T02:23:18.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PricingController.cs",
+              "DocumentMoniker": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\Controllers\\PricingController.cs",
+              "RelativeDocumentMoniker": "Mentorapp\\Controllers\\PricingController.cs",
+              "ToolTip": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\Controllers\\PricingController.cs",
+              "RelativeToolTip": "Mentorapp\\Controllers\\PricingController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T02:38:36.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\Views\\Pricing\\Index.cshtml",
+              "RelativeDocumentMoniker": "Mentorapp\\Views\\Pricing\\Index.cshtml",
+              "ToolTip": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\Views\\Pricing\\Index.cshtml",
+              "RelativeToolTip": "Mentorapp\\Views\\Pricing\\Index.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAAAkwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-29T02:40:02.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Mentorapp\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Mentorapp\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T02:32:23.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\Program.cs",
+              "RelativeDocumentMoniker": "Mentorapp\\Program.cs",
+              "ToolTip": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\Program.cs",
+              "RelativeToolTip": "Mentorapp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T02:25:10.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Mentorapp\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Mentorapp\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAEcAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-29T02:28:03.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PricingServices.cs",
+              "DocumentMoniker": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\Models\\PricingServices.cs",
+              "RelativeDocumentMoniker": "Mentorapp\\Models\\PricingServices.cs",
+              "ToolTip": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\Models\\PricingServices.cs",
+              "RelativeToolTip": "Mentorapp\\Models\\PricingServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T06:24:41.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Pricing.cs",
+              "DocumentMoniker": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\Models\\Pricing.cs",
+              "RelativeDocumentMoniker": "Mentorapp\\Models\\Pricing.cs",
+              "ToolTip": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\Models\\Pricing.cs",
+              "RelativeToolTip": "Mentorapp\\Models\\Pricing.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T06:24:20.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Mentorapp\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Mentorapp\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-29T05:52:57.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Mentorapp\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\appsettings.Development.json",
+              "RelativeToolTip": "Mentorapp\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-29T06:19:38.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20260329035820_mig_2.cs",
+              "DocumentMoniker": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\Data\\Migrations\\20260329035820_mig_2.cs",
+              "RelativeDocumentMoniker": "Mentorapp\\Data\\Migrations\\20260329035820_mig_2.cs",
+              "ToolTip": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\Data\\Migrations\\20260329035820_mig_2.cs",
+              "RelativeToolTip": "Mentorapp\\Data\\Migrations\\20260329035820_mig_2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T06:17:29.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Mentorapp.csproj",
+              "DocumentMoniker": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\Mentorapp.csproj",
+              "RelativeDocumentMoniker": "Mentorapp\\Mentorapp.csproj",
+              "ToolTip": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\Mentorapp.csproj",
+              "RelativeToolTip": "Mentorapp\\Mentorapp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-29T05:54:38.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20260329025914_mig_1.cs",
+              "DocumentMoniker": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\Data\\Migrations\\20260329025914_mig_1.cs",
+              "RelativeDocumentMoniker": "Mentorapp\\Data\\Migrations\\20260329025914_mig_1.cs",
+              "ToolTip": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\Data\\Migrations\\20260329025914_mig_1.cs",
+              "RelativeToolTip": "Mentorapp\\Data\\Migrations\\20260329025914_mig_1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T02:59:32.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Slider.cs",
+              "DocumentMoniker": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\Models\\Slider.cs",
+              "RelativeDocumentMoniker": "Mentorapp\\Models\\Slider.cs",
+              "ToolTip": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\Models\\Slider.cs",
+              "RelativeToolTip": "Mentorapp\\Models\\Slider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T02:54:24.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MentorappDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\Data\\MentorappDbContext.cs",
+              "RelativeDocumentMoniker": "Mentorapp\\Data\\MentorappDbContext.cs",
+              "ToolTip": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\Data\\MentorappDbContext.cs",
+              "RelativeToolTip": "Mentorapp\\Data\\MentorappDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T02:43:32.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MentorappDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\Data\\Migrations\\MentorappDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Mentorapp\\Data\\Migrations\\MentorappDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\Data\\Migrations\\MentorappDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Mentorapp\\Data\\Migrations\\MentorappDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAgwGcAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T03:03:17.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "Mentorapp\\Views\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "C:\\Users\\sevgimf\\Desktop\\MentorApp\\Mentorapp\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "Mentorapp\\Views\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-29T02:27:45.087Z"
             }
           ]
         }

@@ -7,5 +7,6 @@
         public decimal Price { get; set; }
         public bool IsFeatured { get; set; }
         public bool IsAdvanced { get; set; }
+        public List<PricingServices> PricingServices { get; set; } = new List<PricingServices>();
     }
 }

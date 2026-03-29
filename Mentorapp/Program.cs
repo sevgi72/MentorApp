@@ -1,3 +1,4 @@
+using System;
 using Mentorapp.Data;
 using Microsoft.EntityFrameworkCore;
 
@@ -8,13 +9,11 @@ namespace Mentorapp
         public static void Main(string[] args)
         {
             var builder = WebApplication.CreateBuilder(args);
-
+            var config = builder.Configuration;
             // Add services to the container.
             builder.Services.AddControllersWithViews();
-            builder.Services.AddDbContext<Data.MentorappDbContext>(options =>
-                options.UseSqlServer(
-                    "Data Source=(localdb)\\MSSQLLocalDB;Initial Catalog=mentorapp;Integrated Security=True;Connect Timeout=30;Encrypt=True;Trust Server Certificate=True;Application Intent=ReadWrite;Multi Subnet Failover=True"));
-
+            builder.Services.AddDbContext<MentorappDbContext>(options =>
+        options.UseSqlServer(config.GetConnectionString("DefaultConnection")));
             var app = builder.Build();
 
             // Configure the HTTP request pipeline.
